@@ -1,0 +1,21 @@
+dependencies:
+  augtons/freertos-cpp:
+    component_hash: ea2e0d6926e778970d7b2c14cc5d9216b19240cbdba386168080205241a22018
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.4'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.0.3
+  idf:
+    source:
+      type: idf
+    version: 5.5.3
+direct_dependencies:
+- augtons/freertos-cpp
+- idf
+manifest_hash: d046edea1daa54475580b3ecc4990b538ea2122f5f113863faacbed8ab191332
+target: esp32
+version: 2.0.0
